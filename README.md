@@ -14,7 +14,7 @@ claude plugin install plannedo@plannedo
 
 Then start Claude Code, run `/mcp`, pick **plannedo** and sign in. A browser tab opens on plannedo.com; sign in the way you usually do (email, Google or Apple) and press **Allow access**. You do this once.
 
-You need a Plannedo account. The free plan works.
+You need a Plannedo account.
 
 ## Commands
 
@@ -53,8 +53,6 @@ It cannot:
 - replace what you wrote in your journal;
 - edit, archive or complete goals and habits;
 - touch your settings, subscription or billing.
-
-Your plan's limits apply as they do in the app: reminders are a Pro feature, and the free plan holds one active goal and three habits.
 
 To remove access, open **Settings → Connected apps** in Plannedo and press **Disconnect**. You can also run `/mcp` in Claude Code, pick **plannedo** and clear the authentication.
 
