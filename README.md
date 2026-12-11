@@ -58,7 +58,7 @@ Your plan's limits apply as they do in the app: reminders are a Pro feature, and
 
 To remove access, open **Settings → Connected apps** in Plannedo and press **Disconnect**. You can also run `/mcp` in Claude Code, pick **plannedo** and clear the authentication.
 
-Help page: <https://plannedo.com/help/apps/connect-claude/>.
+Help page: <https://plannedo.com/help/assistants/overview/>.
 
 ## Privacy
 
