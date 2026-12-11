@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plannedo": {
+      "type": "http",
+      "url": "https://plannedo.com/mcp"
+    }
+  }
+}
