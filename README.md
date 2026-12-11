@@ -66,9 +66,19 @@ The plugin connects Claude Code to `https://plannedo.com/mcp` with a token issue
 
 Plannedo's privacy policy: <https://plannedo.com/privacy>.
 
-## Other MCP clients
+## Codex and other MCP clients
 
-The server is a standard remote MCP server with OAuth. Any client that supports it can connect to:
+The commands above are specific to Claude Code, but the server behind them is a standard remote MCP server with OAuth. In OpenAI's Codex:
+
+```bash
+codex mcp add plannedo --url https://plannedo.com/mcp
+```
+
+```bash
+codex mcp login plannedo
+```
+
+Any other client that supports remote MCP servers can connect to:
 
 ```text
 https://plannedo.com/mcp
