@@ -76,6 +76,12 @@ codex mcp add plannedo --url https://plannedo.com/mcp
 codex mcp login plannedo
 ```
 
+In Gemini CLI, install this repository as an extension, then run `/mcp auth plannedo` inside Gemini CLI to sign in:
+
+```bash
+gemini extensions install https://github.com/chinyaev/plannedo-claude-plugin
+```
+
 Any other client that supports remote MCP servers can connect to:
 
 ```text

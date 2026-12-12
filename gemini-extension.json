@@ -1,0 +1,10 @@
+{
+  "name": "plannedo",
+  "version": "1.0.0",
+  "description": "Your Plannedo planner in Gemini CLI: read the day and week, add and move tasks, check off habits, set up goals and write the journal.",
+  "mcpServers": {
+    "plannedo": {
+      "httpUrl": "https://plannedo.com/mcp"
+    }
+  }
+}
