@@ -1,0 +1,15 @@
+{
+  "name": "plannedo",
+  "displayName": "Plannedo",
+  "version": "1.0.0",
+  "description": "Your Plannedo planner inside Cursor: see today's tasks, capture to-dos as they come up, plan the week and wrap up the day without leaving the editor.",
+  "author": {
+    "name": "Plannedo",
+    "email": "support@plannedo.com"
+  },
+  "homepage": "https://plannedo.com/help/assistants/overview/",
+  "repository": "https://github.com/chinyaev/plannedo-claude-plugin",
+  "license": "MIT",
+  "keywords": ["planner", "tasks", "todo", "habits", "goals", "journal", "productivity", "mcp"],
+  "logo": "assets/logo.png"
+}
