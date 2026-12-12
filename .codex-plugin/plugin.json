@@ -1,0 +1,35 @@
+{
+  "name": "plannedo",
+  "version": "1.0.0",
+  "description": "Your Plannedo planner inside Codex: see today's tasks, capture to-dos as they come up, plan the week and wrap up the day.",
+  "author": {
+    "name": "Plannedo",
+    "email": "support@plannedo.com",
+    "url": "https://plannedo.com"
+  },
+  "homepage": "https://plannedo.com/help/assistants/codex/",
+  "repository": "https://github.com/chinyaev/plannedo-claude-plugin",
+  "license": "MIT",
+  "keywords": ["planner", "tasks", "todo", "habits", "goals", "journal", "productivity"],
+  "skills": "./skills/",
+  "mcpServers": "./codex-mcp.json",
+  "interface": {
+    "displayName": "Plannedo",
+    "shortDescription": "Your daily planner in Codex",
+    "longDescription": "Plannedo is a daily planner for iPhone, Mac and the web. This plugin connects Codex to your Plannedo account: see what is on today and this week, capture tasks as they come up, spread the Inbox and overdue tasks across the week, check off habits, set up goals and add notes to your journal. Plannedo itself has no AI built in; the plugin gives your assistant access to your planner. You sign in on plannedo.com with OAuth, and no tool deletes anything.",
+    "developerName": "Plannedo",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://plannedo.com/help/assistants/codex/",
+    "supportURL": "https://plannedo.com/help/",
+    "privacyPolicyURL": "https://plannedo.com/privacy",
+    "termsOfServiceURL": "https://plannedo.com/terms",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "What's on my plan today, and is anything overdue?",
+      "Spread my Inbox and overdue tasks across this week.",
+      "Add 'Call the dentist' for Thursday at 10:00."
+    ]
+  }
+}

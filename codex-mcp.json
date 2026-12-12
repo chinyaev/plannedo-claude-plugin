@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "plannedo": {
+      "type": "streamable-http",
+      "url": "https://plannedo.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://plannedo.com/oauth/authorize",
+            "tokenUrl": "https://plannedo.com/oauth/token",
+            "registrationUrl": "https://plannedo.com/oauth/register",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
+    }
+  }
+}

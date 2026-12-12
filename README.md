@@ -76,6 +76,12 @@ codex mcp add plannedo --url https://plannedo.com/mcp
 codex mcp login plannedo
 ```
 
+To get the same commands as skills in Codex, add this repository as a plugin marketplace, then open `/plugins` in Codex and install Plannedo:
+
+```bash
+codex plugin marketplace add chinyaev/plannedo-claude-plugin
+```
+
 In Gemini CLI, install this repository as an extension, then run `/mcp auth plannedo` inside Gemini CLI to sign in:
 
 ```bash
